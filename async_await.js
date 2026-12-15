@@ -21,5 +21,6 @@ async function getUser() {
         console.log(error.message)
     }
 }
+//GET USER
 
 getUser()
