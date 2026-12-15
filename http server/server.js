@@ -24,7 +24,7 @@ const server = http.createServer((req, res) => {
     res.end(page)
 
 });
-
+//SERVER IS LISTNEING
 server.listen(3000, "127.0.0.1", () => {
     console.log("server is running on http://127.0.0.1:3000/");
 });
